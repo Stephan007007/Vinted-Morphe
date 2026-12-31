@@ -1,5 +1,151 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "0.0.0",
-  "patches": []
+  "version": "1.0.0",
+  "patches": [
+    {
+      "name": "Allow screenshots",
+      "description": "Strips FLAG_SECURE from verified dialog window flag calls.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#007782",
+          "signatures": [
+            "a06a617e8c14a1ea65f64d6e7930399b451a001ca887c14ca409d1878e1b2e5b"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "26.50.1",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Block forced updates",
+      "description": "Suppresses the forced app update dialog.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#007782",
+          "signatures": [
+            "a06a617e8c14a1ea65f64d6e7930399b451a001ca887c14ca409d1878e1b2e5b"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "26.50.1",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove ads",
+      "description": "Removes banner, native, catalog, offer, VAN, Rokt, AppLovin, GAM, inbox, and Vungle ads.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#007782",
+          "signatures": [
+            "a06a617e8c14a1ea65f64d6e7930399b451a001ca887c14ca409d1878e1b2e5b"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "26.50.1",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Search brand blacklist",
+      "description": "Hides blacklisted brands from search filter pickers with an in-app manager (2-finger hold or app shortcut).",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#007782",
+          "signatures": [
+            "a06a617e8c14a1ea65f64d6e7930399b451a001ca887c14ca409d1878e1b2e5b"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "26.50.1",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Unlock developer options",
+      "description": "Enables the hidden debug menu and 4-tap gesture without flipping BuildContext.DEBUG globally.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "fr.vinted",
+          "name": "Vinted",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#007782",
+          "signatures": [
+            "a06a617e8c14a1ea65f64d6e7930399b451a001ca887c14ca409d1878e1b2e5b"
+          ],
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "26.50.1",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 32,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    }
+  ]
 }
